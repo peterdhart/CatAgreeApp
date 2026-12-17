@@ -6,7 +6,7 @@ An open-science **R Shiny + Plotly** dashboard for evaluating nominal and ordina
 
 * **Live Web Application (No R Required):** https://peterhart-catagreeapp.share.connect.posit.cloud
 * **Archived Software DOI:** https://doi.org/10.5281/zenodo.25348445
-* **Source Code Repository:** https://github.com + /peterdhart/CatAgreeApp
+* **Source Code Repository:** https://github.com/peterdhart/CatAgreeApp
 * **Companion Continuous Tool (`LoAapp`):** https://doi.org//10.5281/zenodo.25342567
 
 ---
