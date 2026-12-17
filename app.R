@@ -355,14 +355,14 @@ ui <- fluidPage(
     )
   ),
   
-    div(
+      div(
     style = "margin-top: 18px; padding: 12px 16px; background: #ffffff; border-top: 2px solid #d9e1e8; font-size: 11.5px; color: #52606d; border-radius: 0 0 6px 6px;",
     HTML(paste0(
       "<b>Data Privacy:</b> Uploaded CSV files are processed strictly in temporary session RAM and are never saved or logged. ",
       "For sensitive clinical datasets, run locally in RStudio via <code>shiny::runGitHub(\"CatAgreeApp\", \"peterdhart\")</code>.<br>",
       "<b>Suggested Citation:</b> Hart, P. D. (2026). <i>CatAgreeApp: Interactive Categorical Agreement &amp; 2-Way Mosaic Analyzer</i> (v1.0.0). Zenodo. ",
-      "<a href='https://doi.org' target='_blank'>https://doi.org</a> | ",
-      "Companion Continuous Tool (<code>LoAapp</code>): <a href='https://doi.org' target='_blank'>https://doi.org</a>"
+      "<a href='https://doi.org' target='_blank'>10.5281/zenodo.25348445</a> | ",
+      "Companion Continuous Tool (<code>LoAapp</code>): <a href='https://doi.org' target='_blank'>10.5281/zenodo.25342567</a>"
     ))
   )
 )
