@@ -4,7 +4,7 @@
 
 An open-science **R Shiny + Plotly** dashboard for evaluating nominal and ordinal rater agreement, prevalence-adjusted reliability, directional misclassification bias, and subgroup agreement diagnostics.
 
-* **Live Web Application (No R Required):** [Launch Interactive Dashboard](<YOUR-CATAGREE-CONNECT-CLOUD-URL>)
+* **Live Web Application (No R Required):** [Launch Interactive Dashboard](https://peterhart-catagreeapp.share.connect.posit.cloud)
 * **Archived Software DOI:** [https://doi.org](https://doi.org)
 * **Source Code Repository:** [https://github.com](https://github.com)
 * **Companion Continuous Tool (`LoAapp`):** [https://doi.org](https://doi.org)
