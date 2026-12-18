@@ -11,16 +11,19 @@ An open-science **R Shiny + Plotly** dashboard for evaluating nominal and ordina
 
 ---
 
-## Overview & Key Features
+## Overview & Key Features (`v1.1.0`)
 
-Aggregate contingency tables frequently conceal asymmetric rater drift or prevalence-induced "Kappa paradoxes" within specific demographic or clinical subgroups. `CatAgreeApp` automates categorical agreement diagnostics in real time:
+Aggregate contingency tables frequently conceal asymmetric rater drift, outlier panel raters, or prevalence-induced "Kappa paradoxes" within specific demographic or clinical subgroups. `CatAgreeApp` automates both pairwise and multi-rater agreement diagnostics in real time:
 
-1. **Dynamic Subgroup Slicing:** Automatically detects categorical moderators (multi-select dropdowns) and continuous moderators (double-ended range sliders) from any uploaded CSV file.
-2. **Interactive 2-Way Proportional Mosaic Plot:** Scales column widths to Reference marginal proportions and tile heights to Rater 1 conditional proportions, with bold borders highlighting exact diagonal agreement and hover tooltips displaying counts, conditional percentages, expected frequencies, and Pearson residuals.
-3. **Prevalence-Adjusted & Chance-Corrected Reliability:** Computes Gwet's `AC1` (nominal) and quadratic-weighted `AC2` (ordinal) alongside unweighted, linear-weighted ($\kappa_w$), and quadratic-weighted ($\kappa_{qw}$) Cohen's Kappa with asymptotic 95% confidence intervals.
-4. **Automated Guardrails (Symmetry & Kappa Paradox Alerts):** Automatically runs the McNemar–Bowker test of symmetry ($\chi^2$, $p$-value) to detect directional rater shifts ($p < .05$) and flags prevalence-induced Kappa paradoxes when raw agreement is high ($\ge 80\%$) but $\kappa$ lags Gwet's `AC1` by $\ge 0.25$.
-5. **Bangdiwala’s Observer Agreement Chart & Matrix:** Visualizes exact diagonal agreement squares nested within marginal rectangles alongside the full $q \times q$ contingency matrix.
-6. **Batch Subgroup Table (Table 1) & 300-DPI Export:** Generates a side-by-side comparison table across all levels of any selected categorical subgroup and exports 300-DPI PNG mosaic figures and CSV summary tables.
+1. **Dual Analysis Modes (2-Rater Pairwise & 3+ Rater Multi-Rater Panel):** Seamlessly switch between pairwise method comparison and multi-rater panel evaluation ($R \ge 3$) with built-in demonstration datasets and custom CSV uploads.
+2. **Dynamic Subgroup Slicing:** Automatically detects categorical moderators (multi-select dropdowns) and continuous moderators (double-ended range sliders) from any uploaded CSV file.
+3. **Interactive 2-Way Proportional Mosaic & Bangdiwala Charts (2-Rater Mode):** Scales column widths to Reference marginal proportions and tile heights to Rater 1 conditional proportions, paired with Bangdiwala's observer agreement chart and full $q \times q$ contingency matrix.
+4. **Multi-Rater Panel Visualizations ($R \ge 3$ Mode):** Displays a stacked marginal category proportion chart (to spot harsh/lenient rater drift) alongside an interactive $R \times R$ pairwise Gwet's `AC1` heatmap (to isolate outlier raters).
+5. **Prevalence-Adjusted, Chance-Corrected & Missing-Data Tolerant Reliability:**
+   * **2-Rater Mode:** Gwet's `AC1` & quadratic `AC2`, unweighted/linear/quadratic Cohen's $\kappa$ (with 95% CIs), Bangdiwala's $B$, and McNemar–Bowker symmetry $\chi^2$.
+   * **Multi-Rater Mode ($R \ge 3$):** Multi-rater Gwet's `AC1` & quadratic `AC2` (with 95% CIs), Fleiss' $\kappa$ (with 95% CI), and nominal & ordinal Krippendorff's $\alpha$ (handling incomplete panel ratings natively).
+6. **Automated Diagnostic Guardrails:** Flags directional rater shifts (Bowker $p < .05$), prevalence-induced Kappa paradoxes, incomplete panel designs, and outlier panel raters.
+7. **Batch Subgroup Table (Table 1) & 300-DPI Export:** Generates a side-by-side comparison table across all levels of any selected categorical subgroup and exports 300-DPI PNG figures and CSV summary tables.
 
 ---
 
