@@ -731,12 +731,14 @@ server <- function(input, output, session) {
       ))
     )
   })
-  output$mosaic_plot <- renderPlotly({
+    output$mosaic_plot <- renderPlotly({
     st <- stats_2()
     req(st)
     q <- st$q; cats <- st$cats; col_p <- st$col_p; gap <- 0.015
-    shapes <- list(); hover_x <- numeric(0); hover_y <- numeric(0); hover_txt <- character(0); x_ticks <- numeric(q)
+    shapes <- list(); hover_x <- numeric(0); hover_y <- numeric(0)
+    hover_txt <- character(0); hover_cat <- character(0); x_ticks <- numeric(q)
     pal <- rep(c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7", "#56B4E9"), length.out = q)
+    
     curr_x <- 0
     for (j in 1:q) {
       w <- col_p[j] * (1 - gap * (q - 1))
@@ -754,13 +756,12 @@ server <- function(input, output, session) {
           fillcolor = fill_rgba, line = list(color = ifelse(is_diag, "#1f2d3d", "#ffffff"), width = ifelse(is_diag, 2.2, 1))
         )
         if (st$mat[i, j] > 0) {
-          hover_x <- c(hover_x, (x0 + x1) / 2); hover_y <- c(hover_y, (y0 + y1) / 2)
+          hover_x <- c(hover_x, (x0 + x1) / 2)
+          hover_y <- c(hover_y, (y0 + y1) / 2)
+          hover_cat <- c(hover_cat, paste0("R1: ", cats[i]))
           status_lbl <- if (is_diag) "EXACT AGREEMENT" else if (abs(i - j) == 1) "Adjacent (±1)" else "Off-Diagonal Disagreement"
           hover_txt <- c(hover_txt, sprintf(
-            "%s
-%s (R1): %s | %s (Ref): %s
-Count (n): %d (%.1f%% of Total)
-Col Conditional %%: %.1f%% | Pearson Resid: %+.2f",
+            "<b>%s</b><br><b>%s (R1):</b> %s | <b>%s (Ref):</b> %s<br><b>Count (n):</b> %d (%.1f%% of Total)<br><b>Col Conditional %%:</b> %.1f%% | <b>Pearson Resid:</b> %+.2f",
             status_lbl, input$r1_col, cats[i], input$r2_col, cats[j],
             st$mat[i, j], st$p_mat[i, j] * 100, cond_p * 100, st$resid_mat[i, j]
           ))
@@ -769,19 +770,18 @@ Col Conditional %%: %.1f%% | Pearson Resid: %+.2f",
       }
       curr_x <- x1 + gap
     }
-    p <- plot_ly(x = hover_x, y = hover_y, type = "scatter", mode = "markers",
-                 marker = list(size = 14, opacity = 0), text = hover_txt, hoverinfo = "text", showlegend = FALSE)
-    for (i in 1:q) {
-      p <- add_trace(p, x = NA_real_, y = NA_real_, type = "scatter", mode = "markers",
-                     marker = list(size = 10, color = pal[i], symbol = "square"),
-                     name = paste0("R1: ", cats[i]), hoverinfo = "none", showlegend = TRUE,
-                     inherit = FALSE)
-    }
-    p %>% layout(
+    
+    hover_fac <- factor(hover_cat, levels = paste0("R1: ", cats))
+    
+    plot_ly(
+      x = hover_x, y = hover_y, color = hover_fac, colors = pal,
+      type = "scatter", mode = "markers",
+      marker = list(size = 10, symbol = "square", opacity = 0.01),
+      text = hover_txt, hoverinfo = "text", showlegend = TRUE
+    ) %>% layout(
       title = list(text = "2-Way Proportional Mosaic Plot (Bold Borders = Exact Diagonal Agreement)", font = list(size = 13)),
       xaxis = list(title = paste0(input$r2_col, " (Reference Marginal Width)"), range = c(0, 1), tickvals = x_ticks,
-                   ticktext = sprintf("%s
-(n=%d)", cats, st$col_n), zeroline = FALSE, showgrid = FALSE),
+                   ticktext = sprintf("%s<br>(n=%d)", cats, st$col_n), zeroline = FALSE, showgrid = FALSE),
       yaxis = list(title = paste0("Conditional Proportion of ", input$r1_col), range = c(0, 1), tickformat = ".0%", zeroline = FALSE, showgrid = FALSE),
       shapes = shapes, legend = list(orientation = "h", y = -0.22)
     )
