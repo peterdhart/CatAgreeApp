@@ -675,11 +675,12 @@ server <- function(input, output, session) {
   
 #  ----------------- 2-RATER REACTIVES & OUTPUTS -----------------
     
-    stats_2 <- reactive({
-      req(input$rater_mode == "two", input$r1_col, input$r2_col)
-      df <- filtered_data()
-      compute_cat_stats(df[[input$r1_col]], df[[input$r2_col]])
-    })
+  stats_2 <- reactive({
+    req(input$rater_mode == "two", input$r1_col, input$r2_col)
+    df <- filtered_data()
+    req(all(c(input$r1_col, input$r2_col) %in% names(df)))
+    compute_cat_stats(df[[input$r1_col]], df[[input$r2_col]])
+  })
   output$diag_banner_2 <- renderUI({
     st <- stats_2()
     if (is.null(st)) return(div(class = "warn-banner", "Fewer than 3 valid cases or 2 categories. Widen filters."))
@@ -815,11 +816,13 @@ Col Conditional %%: %.1f%% | Pearson Resid: %+.2f",
   
 #  ----------------- MULTI-RATER (R >= 3) REACTIVES & OUTPUTS -----------------
     
-    stats_multi <- reactive({
-      req(input$rater_mode == "multi", length(input$multi_cols) >= 3)
-      df <- filtered_data()
-      compute_multirater_stats(df[, input$multi_cols, drop = FALSE])
-    })
+  stats_multi <- reactive({
+    req(input$rater_mode == "multi", length(input$multi_cols) >= 3)
+    df <- filtered_data()
+    req(all(input$multi_cols %in% names(df)))
+    compute_multirater_stats(df[, input$multi_cols, drop = FALSE])
+  })
+
   output$diag_banner_multi <- renderUI({
     if (length(input$multi_cols) < 3) {
       return(div(class = "warn-banner", "Please select at least 3 rater columns in the sidebar to run Multi-Rater Panel analysis."))
