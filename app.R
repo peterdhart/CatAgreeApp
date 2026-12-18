@@ -956,11 +956,11 @@ Pairwise Gwet's AC1: %{z:.2f}"
     selectInput("batch_cat_col", "Select Subgroup Variable for Side-by-Side Table 1:", choices = mods$cat)
   })
   
-  batch_table_df <- reactive({
+    batch_table_df <- reactive({
     df <- raw_data()
-    req(input$batch_cat_col)
+    req(input$batch_cat_col, input$batch_cat_col %in% names(df))
     if (input$rater_mode == "two") {
-      req(input$r1_col, input$r2_col)
+      req(input$r1_col, input$r2_col, all(c(input$r1_col, input$r2_col) %in% names(df)))
       format_row <- function(label, sub_df) {
         st <- compute_cat_stats(sub_df[[input$r1_col]], sub_df[[input$r2_col]])
         if (is.null(st)) return(NULL)
@@ -977,7 +977,7 @@ Pairwise Gwet's AC1: %{z:.2f}"
         )
       }
     } else {
-      req(length(input$multi_cols) >= 3)
+      req(length(input$multi_cols) >= 3, all(input$multi_cols %in% names(df)))
       format_row <- function(label, sub_df) {
         st <- compute_multirater_stats(sub_df[, input$multi_cols, drop = FALSE])
         if (is.null(st)) return(NULL)
