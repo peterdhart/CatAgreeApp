@@ -772,9 +772,10 @@ Col Conditional %%: %.1f%% | Pearson Resid: %+.2f",
     p <- plot_ly(x = hover_x, y = hover_y, type = "scatter", mode = "markers",
                  marker = list(size = 14, opacity = 0), text = hover_txt, hoverinfo = "text", showlegend = FALSE)
     for (i in 1:q) {
-      p <- add_trace(p, x = -1, y = -1, type = "scatter", mode = "markers",
+      p <- add_trace(p, x = NA_real_, y = NA_real_, type = "scatter", mode = "markers",
                      marker = list(size = 10, color = pal[i], symbol = "square"),
-                     name = paste0("R1: ", cats[i]), hoverinfo = "none", showlegend = TRUE)
+                     name = paste0("R1: ", cats[i]), hoverinfo = "none", showlegend = TRUE,
+                     inherit = FALSE)
     }
     p %>% layout(
       title = list(text = "2-Way Proportional Mosaic Plot (Bold Borders = Exact Diagonal Agreement)", font = list(size = 13)),
