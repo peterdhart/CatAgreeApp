@@ -53,5 +53,5 @@ shiny::runGitHub("CatAgreeApp", "peterdhart")
 If you use this software in your research, please cite the Zenodo software archive and companion methodological paper:
 
 * **Software (`CatAgreeApp`):** Hart, P. D. (2026). *CatAgreeApp: Interactive Categorical Agreement & 2-Way Mosaic Analyzer* (Version 1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25348445
-* **Companion Continuous Software (`LoAapp`):** Hart, P. D. (2026). *LoAapp: Interactive Subgroup Reliability & Bland-Altman LoA Analyzer* (Version 1.0.0) [Computer software]. Zenodo. https://peterhart-loaapp.share.connect.posit.cloud
+* **Companion Continuous Software (`LoAapp`):** Hart, P. D. (2026). *LoAapp: Interactive Subgroup Reliability & Bland-Altman LoA Analyzer* (Version 1.0.0) [Computer software]. [Zenodo](https://doi.org/10.5281/zenodo.25342567). https://peterhart-loaapp.share.connect.posit.cloud
 * **Methodological Tutorial:** Hart, P. D. (2026). *Interactive subgroup reliability and Bland-Altman Limits of Agreement analysis*. Research in Psychology and Behavioral Sciences.
