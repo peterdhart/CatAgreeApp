@@ -900,7 +900,8 @@ server <- function(input, output, session) {
       title = list(text = "Rater Category Proportions (Marginal Bias Check)", font = list(size = 13)),
       xaxis = list(title = "Percentage of Assigned Ratings (%)", range = c(0, 100)),
       yaxis = list(title = "", autorange = "reversed"),
-      legend = list(orientation = "h", y = -0.22)
+      legend = list(orientation = "h", y = -0.28),
+      margin = list(b = 75)
     )
   })
   output$multi_heatmap_plot <- renderPlotly({
