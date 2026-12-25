@@ -932,15 +932,50 @@ Pairwise Gwet's AC1: %{z:.2f}"
     filename = function() paste0("CatAgree_300DPI_", Sys.Date(), ".png"),
     content = function(file) {
       png(file, width = 7.5, height = 5.5, units = "in", res = 300)
-      par(mar = c(4.5, 4.5, 3, 1.5))
       if (input$rater_mode == "two") {
         st <- stats_2(); req(st)
-        mosaicplot(t(st$mat),
-                   main = sprintf("2-Way Categorical Agreement Mosaic (n = %d, AC1 = %.2f, κ = %.2f)", st$n, st$ac1$est, st$k_unw$est),
-                   xlab = input$r2_col, ylab = input$r1_col,
-                   color = c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7")[seq_len(st$q)], las = 1)
+        q <- st$q; cats <- st$cats; col_p <- st$col_p; gap <- 0.015
+        pal <- rep(c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7", "#56B4E9"), length.out = q)
+        
+        par(mar = c(5.8, 4.5, 3.0, 1.5))
+        plot(NA, xlim = c(0, 1), ylim = c(0, 1), xaxs = "i", yaxs = "i",
+             axes = FALSE, xlab = "", ylab = sprintf("Conditional Proportion of %s", input$r1_col),
+             main = sprintf("2-Way Proportional Mosaic Plot (n = %d, AC1 = %.2f, κ = %.2f)", st$n, st$ac1$est, st$k_unw$est),
+             cex.main = 1.05, cex.lab = 0.95)
+        axis(2, at = seq(0, 1, 0.2), labels = paste0(seq(0, 100, 20), "%"), las = 1, cex.axis = 0.85)
+        
+        x_ticks <- numeric(q)
+        curr_x <- 0
+        for (j in 1:q) {
+          w <- col_p[j] * (1 - gap * (q - 1))
+          x0 <- curr_x; x1 <- curr_x + max(w, 0.005)
+          x_ticks[j] <- (x0 + x1) / 2
+          col_total <- st$col_n[j]
+          curr_y <- 0
+          for (i in 1:q) {
+            cond_p <- if (col_total > 0) st$mat[i, j] / col_total else 1 / q
+            h <- cond_p * (1 - gap * (q - 1))
+            y0 <- curr_y; y1 <- curr_y + max(h, 0.005)
+            is_diag <- (i == j)
+            rgb_col <- col2rgb(pal[i])
+            fill_col <- rgb(rgb_col[1], rgb_col[2], rgb_col[3], alpha = round(255 * ifelse(is_diag, 0.88, 0.45)), maxColorValue = 255)
+            if (st$mat[i, j] > 0) {
+              rect(x0, y0, x1, y1, col = fill_col,
+                   border = ifelse(is_diag, "#1f2d3d", "#ffffff"),
+                   lwd = ifelse(is_diag, 2.2, 0.8))
+            }
+            curr_y <- y1 + gap
+          }
+          curr_x <- x1 + gap
+        }
+        
+        axis(1, at = x_ticks, labels = sprintf("%s\n(n=%d)", cats, st$col_n), tick = FALSE, line = 0.3, cex.axis = 0.82)
+        mtext(sprintf("%s (Reference Marginal Width)", input$r2_col), side = 1, line = 2.7, cex = 0.95)
+        legend("bottom", inset = c(0, -0.26), xpd = TRUE, horiz = TRUE, bty = "n",
+               legend = paste0("R1: ", cats), fill = pal, border = "#34495e", cex = 0.8)
       } else {
         st <- stats_multi(); req(st)
+        par(mar = c(4.5, 5.5, 3, 1.5))
         barplot(t(st$marg_mat) * 100, beside = FALSE, horiz = TRUE, las = 1,
                 col = c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7")[seq_len(st$q)],
                 xlab = "Percentage of Ratings (%)",
