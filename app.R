@@ -974,14 +974,36 @@ Pairwise Gwet's AC1: %{z:.2f}"
         mtext(sprintf("%s (Reference Marginal Width)", input$r2_col), side = 1, line = 2.7, cex = 0.95)
         legend("bottom", inset = c(0, -0.26), xpd = TRUE, horiz = TRUE, bty = "n",
                legend = paste0("R1: ", cats), fill = pal, border = "#34495e", cex = 0.8)
+        
       } else {
         st <- stats_multi(); req(st)
-        par(mar = c(4.5, 5.5, 3, 1.5))
-        barplot(t(st$marg_mat) * 100, beside = FALSE, horiz = TRUE, las = 1,
-                col = c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7")[seq_len(st$q)],
-                xlab = "Percentage of Ratings (%)",
-                main = sprintf("Multi-Rater Marginal Proportions (n = %d, AC1 = %.2f, α_ord = %.2f)", st$n, st$ac1$est, st$kripp_ord))
-        legend("bottomright", legend = st$cats, fill = c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7")[seq_len(st$q)], bg = "white", cex = 0.8)
+        pal <- rep(c("#0072B2", "#009E73", "#E69F00", "#D55E00", "#CC79A7", "#56B4E9"), length.out = st$q)
+        par(mfrow = c(1, 2), mar = c(5.2, 5.5, 3.0, 1.2))
+        
+        # Panel A: Rater Category Proportions (Top-to-Bottom Clinician_1..4)
+        marg_rev <- t(st$marg_mat[rev(seq_len(st$R)), , drop = FALSE]) * 100
+        barplot(marg_rev, beside = FALSE, horiz = TRUE, las = 1, col = pal,
+                xlab = "Percentage of Assigned Ratings (%)",
+                main = "A. Rater Category Proportions", cex.main = 1.0, cex.axis = 0.85, cex.names = 0.85)
+        legend("bottom", inset = c(0, -0.32), xpd = TRUE, horiz = TRUE, bty = "n",
+               legend = st$cats, fill = pal, border = "#34495e", cex = 0.72)
+        
+        # Panel B: Pairwise Inter-Rater Agreement Matrix (Gwet's AC1)
+        par(mar = c(5.2, 5.5, 3.0, 1.5))
+        R <- st$R
+        z_rev <- st$pair_ac1[rev(seq_len(R)), , drop = FALSE]
+        teal_pal <- colorRampPalette(c("#e8f8f5", "#76d7c4", "#16a085", "#0e6251"))(100)
+        image(1:R, 1:R, t(z_rev), zlim = c(0, 1), col = teal_pal, axes = FALSE,
+              xlab = "", ylab = "", main = "B. Pairwise Gwet's AC1 Matrix", cex.main = 1.0)
+        axis(1, at = 1:R, labels = st$r_names, las = 2, tick = FALSE, cex.axis = 0.82)
+        axis(2, at = 1:R, labels = rev(st$r_names), las = 1, tick = FALSE, cex.axis = 0.82)
+        for (r in 1:R) {
+          for (c in 1:R) {
+            text(c, r, sprintf("%.2f", z_rev[r, c]), cex = 0.85, font = 2,
+                 col = ifelse(z_rev[r, c] > 0.65, "white", "#1f2d3d"))
+          }
+        }
+        box(col = "#34495e")
       }
       dev.off()
     }
