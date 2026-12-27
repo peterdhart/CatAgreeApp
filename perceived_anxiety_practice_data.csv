@@ -1,0 +1,361 @@
+Subject_ID,Sex,Age,Shift_Schedule,Clinical_Setting,Sleep_Quality,Exercise_Min_Wk,Anx_Item1,Anx_Item2,Anx_Item3,Anx_Item4,Anx_Item5,Anx_Item6,Anx_Item7,Anx_Item8,Anxiety_Ref_Cont,Anxiety_EMA_Cont,Anxiety_Ref_Binary,Anxiety_EMA_Binary,Anxiety_Ref_Stage3,Anxiety_EMA_Stage3,Panel_Rater_1,Panel_Rater_2,Panel_Rater_3,Panel_Rater_4
+SUBJ_001,Male,70,Day Shift,Primary Care,Fair,153,2,1,2,1,0,2,1,0,9,9.5,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_002,Male,49,Night/Rotating,Primary Care,Fair,106,1,2,1,1,2,2,1,3,13,14.2,Low Anxiety,Low Anxiety,1,2,1,2,1,1
+SUBJ_003,Female,54,Day Shift,Telehealth,Good,115,3,2,1,0,3,3,2,1,15,7,Low Anxiety,Low Anxiety,2,1,2,2,1,2
+SUBJ_004,Female,66,Day Shift,Outpatient Clinic,Fair,61,1,4,3,2,1,3,2,2,18,18.4,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_005,Female,38,Day Shift,Outpatient Clinic,Good,68,1,3,2,3,0,1,2,1,13,11,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_006,Male,60,Night/Rotating,Outpatient Clinic,Good,130,2,1,2,3,1,2,3,0,14,18.2,Low Anxiety,High Anxiety,2,2,2,1,2,2
+SUBJ_007,Female,69,Day Shift,Primary Care,Good,134,1,1,1,2,2,2,3,3,15,14.5,Low Anxiety,Low Anxiety,2,2,2,2,1,2
+SUBJ_008,Female,25,Night/Rotating,Primary Care,Good,384,0,0,1,0,0,2,0,0,3,5.7,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_009,Male,19,Night/Rotating,Outpatient Clinic,Poor,60,3,4,3,4,4,5,4,5,32,34.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_010,Male,34,Day Shift,Outpatient Clinic,Poor,274,3,1,1,3,2,3,2,3,18,17.4,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_011,Female,19,Night/Rotating,Telehealth,Fair,354,3,3,4,3,4,3,4,2,26,30,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_012,Female,36,Day Shift,Outpatient Clinic,Fair,125,0,0,1,1,1,1,2,2,8,5.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_013,Female,33,Day Shift,Primary Care,Fair,107,5,2,2,4,1,3,2,4,23,24.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_014,Male,56,Day Shift,Outpatient Clinic,Good,238,1,2,1,1,3,1,1,3,13,9.6,Low Anxiety,Low Anxiety,1,1,1,2,1,2
+SUBJ_015,Male,24,Day Shift,Telehealth,Good,48,1,4,4,2,1,1,1,0,14,12.5,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_016,Male,47,Night/Rotating,Outpatient Clinic,Good,32,2,4,3,3,1,3,2,1,19,24,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_017,Male,67,Day Shift,Primary Care,Fair,90,3,3,2,2,3,2,2,1,18,19.9,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_018,Male,73,Day Shift,Primary Care,Poor,101,5,5,3,3,4,4,4,4,32,29.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_019,Male,37,Day Shift,Outpatient Clinic,Good,30,2,1,1,1,3,3,2,1,14,15.8,Low Anxiety,Low Anxiety,2,2,2,2,1,2
+SUBJ_020,Male,75,Day Shift,Primary Care,Fair,205,4,1,2,2,1,4,3,3,20,19.7,High Anxiety,High Anxiety,2,2,3,2,2,2
+SUBJ_021,Female,71,Day Shift,Outpatient Clinic,Good,311,1,4,2,1,0,1,1,0,10,9.7,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_022,Female,58,Night/Rotating,Primary Care,Good,175,3,1,3,2,1,2,3,0,15,18.9,Low Anxiety,High Anxiety,2,2,2,2,2,
+SUBJ_023,Female,72,Day Shift,Primary Care,Fair,274,3,2,3,3,3,2,3,2,21,22.5,High Anxiety,High Anxiety,2,3,2,2,3,2
+SUBJ_024,Female,26,Night/Rotating,Primary Care,Fair,53,3,4,3,4,2,3,3,2,24,28.4,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_025,Male,34,Night/Rotating,Primary Care,Fair,25,2,2,2,3,2,2,2,2,17,21.4,Low Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_026,Male,23,Night/Rotating,Outpatient Clinic,Fair,198,4,3,2,1,3,3,3,4,23,27.2,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_027,Female,19,Day Shift,Primary Care,Fair,115,2,1,2,1,0,1,0,1,8,7.7,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_028,Female,23,Day Shift,Outpatient Clinic,Good,101,3,3,1,2,0,2,3,2,16,16.7,Low Anxiety,Low Anxiety,2,2,1,2,2,
+SUBJ_029,Male,62,Night/Rotating,Primary Care,Good,82,1,5,5,2,3,3,2,2,23,25.7,High Anxiety,High Anxiety,3,3,2,2,3,2
+SUBJ_030,Female,52,Day Shift,Outpatient Clinic,Poor,123,2,1,3,3,2,3,2,3,19,17.9,High Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_031,Male,27,Night/Rotating,Primary Care,Good,141,2,2,2,2,2,1,2,1,14,18.9,Low Anxiety,High Anxiety,2,2,2,2,1,1
+SUBJ_032,Male,72,Night/Rotating,Outpatient Clinic,Fair,260,4,2,2,3,3,3,3,3,23,27.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_033,Female,50,Day Shift,Outpatient Clinic,Good,235,2,1,2,2,2,2,1,2,14,12.6,Low Anxiety,Low Anxiety,2,1,2,2,2,2
+SUBJ_034,Female,59,Night/Rotating,Primary Care,Good,237,3,1,3,2,3,2,4,3,21,21.5,High Anxiety,High Anxiety,2,3,2,3,2,
+SUBJ_035,Female,63,Night/Rotating,Primary Care,Poor,165,4,4,3,4,3,3,5,3,29,31,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_036,Male,30,Day Shift,Primary Care,Poor,175,3,1,1,1,1,1,1,3,12,12.4,Low Anxiety,Low Anxiety,1,1,2,1,1,2
+SUBJ_037,Male,69,Day Shift,Outpatient Clinic,Good,159,3,3,3,3,2,2,2,2,20,22,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_038,Female,57,Night/Rotating,Primary Care,Fair,37,3,1,3,2,2,3,3,2,19,23.9,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_039,Female,73,Day Shift,Telehealth,Fair,327,2,2,2,1,1,2,3,1,14,11.1,Low Anxiety,Low Anxiety,2,1,1,2,1,2
+SUBJ_040,Male,58,Day Shift,Telehealth,Good,109,2,1,2,1,1,2,1,4,14,20,Low Anxiety,High Anxiety,2,2,2,2,,2
+SUBJ_041,Female,20,Day Shift,Outpatient Clinic,Good,269,2,2,1,2,2,2,1,1,13,10.9,Low Anxiety,Low Anxiety,1,1,1,2,1,
+SUBJ_042,Male,18,Day Shift,Telehealth,Poor,152,1,3,4,2,2,3,2,1,18,33,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_043,Female,63,Day Shift,Outpatient Clinic,Fair,223,3,4,3,2,3,3,4,2,24,24.4,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_044,Male,41,Night/Rotating,Outpatient Clinic,Fair,135,0,2,1,3,3,2,2,3,16,20,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_045,Male,69,Day Shift,Primary Care,Good,389,2,0,1,1,0,1,1,1,7,3.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_046,Male,18,Day Shift,Telehealth,Good,18,2,2,2,2,3,2,1,3,17,11.6,Low Anxiety,Low Anxiety,2,1,2,2,2,2
+SUBJ_047,Male,63,Day Shift,Outpatient Clinic,Poor,137,3,2,4,3,4,2,2,4,24,23,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_048,Male,29,Night/Rotating,Outpatient Clinic,Good,229,1,1,2,3,3,1,2,2,15,18.1,Low Anxiety,High Anxiety,2,2,1,2,,2
+SUBJ_049,Female,30,Day Shift,Telehealth,Good,133,1,3,1,1,1,0,1,2,10,6.1,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_050,Female,28,Day Shift,Primary Care,Good,83,4,3,3,3,3,4,1,3,24,24.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_051,Female,53,Night/Rotating,Outpatient Clinic,Fair,38,1,2,3,2,3,3,2,2,18,20.7,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_052,Male,72,Night/Rotating,Primary Care,Fair,191,4,3,2,1,2,2,3,4,21,21,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_053,Female,73,Day Shift,Primary Care,Good,40,2,2,2,3,3,1,3,3,19,16.4,High Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_054,Male,23,Day Shift,Outpatient Clinic,Good,153,2,4,2,4,3,2,3,1,21,21.2,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_055,Female,36,Day Shift,Outpatient Clinic,Poor,93,3,3,3,3,5,2,5,2,26,28,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_056,Male,38,Day Shift,Outpatient Clinic,Good,81,4,3,1,3,3,2,1,3,20,18.6,High Anxiety,High Anxiety,2,2,2,2,,3
+SUBJ_057,Female,21,Day Shift,Primary Care,Poor,31,2,3,2,3,3,2,1,1,17,15.1,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_058,Male,63,Day Shift,Primary Care,Good,174,0,1,1,0,0,0,0,0,2,5,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_059,Male,26,Night/Rotating,Outpatient Clinic,Poor,222,3,1,1,3,4,2,2,0,16,20.4,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_060,Female,60,Day Shift,Primary Care,Fair,134,3,4,2,0,2,2,2,2,17,15.9,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_061,Male,56,Day Shift,Outpatient Clinic,Poor,79,4,3,3,3,4,3,2,3,25,24.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_062,Female,53,Night/Rotating,Outpatient Clinic,Poor,108,5,5,3,4,4,5,5,3,34,33.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_063,Female,72,Night/Rotating,Primary Care,Good,71,4,3,3,2,3,2,2,2,21,25.8,High Anxiety,High Anxiety,2,3,2,2,,3
+SUBJ_064,Female,55,Night/Rotating,Primary Care,Good,109,3,2,2,3,4,3,3,3,23,25.5,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_065,Female,55,Day Shift,Outpatient Clinic,Poor,13,4,1,3,3,2,1,3,4,21,20,High Anxiety,High Anxiety,2,2,2,2,2,3
+SUBJ_066,Male,20,Day Shift,Outpatient Clinic,Poor,116,0,1,0,0,0,1,0,1,3,1.9,Low Anxiety,Low Anxiety,1,1,1,1,,1
+SUBJ_067,Female,56,Day Shift,Primary Care,Poor,76,3,1,4,3,3,4,2,3,23,24.1,High Anxiety,High Anxiety,3,3,3,2,3,3
+SUBJ_068,Male,65,Day Shift,Telehealth,Poor,420,3,3,2,2,2,3,2,2,19,26.7,High Anxiety,High Anxiety,2,3,2,3,2,3
+SUBJ_069,Male,38,Night/Rotating,Outpatient Clinic,Fair,134,3,2,4,3,2,3,1,4,22,25.6,High Anxiety,High Anxiety,3,3,3,3,3,2
+SUBJ_070,Male,68,Night/Rotating,Outpatient Clinic,Fair,98,3,2,3,3,3,4,3,2,23,24.6,High Anxiety,High Anxiety,3,3,3,2,2,3
+SUBJ_071,Male,33,Day Shift,Primary Care,Good,59,2,2,1,2,2,1,2,1,13,12,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_072,Female,65,Day Shift,Outpatient Clinic,Poor,163,3,2,3,2,4,2,2,2,20,21.6,High Anxiety,High Anxiety,2,2,2,3,2,3
+SUBJ_073,Female,43,Night/Rotating,Primary Care,Poor,107,2,1,2,3,3,2,2,2,17,17.2,Low Anxiety,Low Anxiety,2,2,2,2,2,
+SUBJ_074,Female,58,Day Shift,Primary Care,Fair,32,5,4,5,5,3,5,3,4,34,32.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_075,Female,42,Day Shift,Telehealth,Fair,52,1,2,2,2,1,0,2,2,12,17.2,Low Anxiety,Low Anxiety,1,2,1,1,2,2
+SUBJ_076,Female,32,Day Shift,Outpatient Clinic,Good,120,0,1,1,2,3,1,2,2,12,15.3,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_077,Male,39,Night/Rotating,Telehealth,Poor,89,2,1,2,2,1,2,3,2,15,22.8,Low Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_078,Female,28,Day Shift,Primary Care,Good,59,1,1,2,2,3,4,2,3,18,20.5,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_079,Male,69,Night/Rotating,Outpatient Clinic,Fair,67,1,1,1,1,2,0,1,3,10,13,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_080,Female,45,Night/Rotating,Outpatient Clinic,Good,219,2,3,3,3,4,3,4,4,26,27.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_081,Female,28,Day Shift,Telehealth,Fair,170,2,2,2,1,2,3,2,3,17,12.6,Low Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_082,Female,64,Day Shift,Primary Care,Good,67,1,0,0,0,0,0,1,0,2,2.3,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_083,Female,40,Day Shift,Primary Care,Poor,42,4,1,2,4,3,4,3,2,23,23,High Anxiety,High Anxiety,3,3,3,3,3,
+SUBJ_084,Female,57,Day Shift,Outpatient Clinic,Fair,316,3,3,4,3,2,4,3,4,26,24,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_085,Male,66,Night/Rotating,Telehealth,Good,114,2,2,2,1,2,3,3,2,17,25.3,Low Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_086,Female,33,Day Shift,Primary Care,Fair,177,1,1,3,0,2,1,0,3,11,10.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_087,Female,66,Day Shift,Telehealth,Good,83,2,3,1,0,1,2,3,1,13,7.8,Low Anxiety,Low Anxiety,1,1,1,1,2,2
+SUBJ_088,Female,54,Day Shift,Outpatient Clinic,Good,99,1,1,1,3,0,0,0,0,6,5.5,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_089,Male,35,Day Shift,Telehealth,Good,72,1,2,1,2,1,3,3,1,14,23,Low Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_090,Female,68,Day Shift,Primary Care,Good,102,2,2,1,3,1,2,2,3,16,14.3,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_091,Female,74,Day Shift,Outpatient Clinic,Good,135,3,2,1,3,1,3,2,3,18,18.5,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_092,Male,38,Day Shift,Outpatient Clinic,Fair,128,2,2,2,1,2,1,2,3,15,15.7,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_093,Female,30,Night/Rotating,Outpatient Clinic,Poor,92,5,5,5,4,5,5,5,4,38,39.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_094,Male,54,Night/Rotating,Primary Care,Fair,321,1,2,2,0,0,2,2,2,11,13.7,Low Anxiety,Low Anxiety,1,2,1,1,,1
+SUBJ_095,Female,71,Day Shift,Outpatient Clinic,Fair,118,1,1,1,2,1,0,0,2,8,7.1,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_096,Female,73,Day Shift,Outpatient Clinic,Poor,127,5,3,3,4,4,3,3,4,29,25.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_097,Male,45,Day Shift,Primary Care,Poor,59,3,3,3,2,4,3,3,2,23,21.4,High Anxiety,High Anxiety,3,2,2,3,3,3
+SUBJ_098,Female,75,Night/Rotating,Telehealth,Fair,145,3,4,4,3,4,3,4,3,28,24.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_099,Male,64,Day Shift,Telehealth,Fair,55,4,2,3,3,3,3,3,5,26,19.3,High Anxiety,High Anxiety,3,2,3,3,3,3
+SUBJ_100,Female,53,Night/Rotating,Outpatient Clinic,Good,224,4,4,2,2,3,2,3,2,22,27.6,High Anxiety,High Anxiety,3,3,2,3,2,3
+SUBJ_101,Female,40,Day Shift,Primary Care,Fair,158,1,1,1,1,3,3,1,2,13,16.8,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_102,Female,60,Night/Rotating,Outpatient Clinic,Poor,121,1,2,3,1,2,3,3,2,17,20.4,Low Anxiety,High Anxiety,2,2,2,2,1,2
+SUBJ_103,Male,64,Night/Rotating,Telehealth,Good,185,5,3,2,3,2,3,5,2,25,18.9,High Anxiety,High Anxiety,3,2,3,3,3,3
+SUBJ_104,Male,75,Night/Rotating,Outpatient Clinic,Fair,191,4,3,4,4,3,3,4,4,29,32.2,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_105,Female,67,Day Shift,Telehealth,Poor,158,1,3,3,1,1,1,1,0,11,4,Low Anxiety,Low Anxiety,1,1,2,1,1,2
+SUBJ_106,Male,42,Day Shift,Primary Care,Fair,124,3,4,3,3,3,1,3,1,21,20.8,High Anxiety,High Anxiety,2,2,2,3,3,2
+SUBJ_107,Male,32,Day Shift,Outpatient Clinic,Poor,346,2,2,3,2,2,1,2,1,15,14.2,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_108,Female,18,Night/Rotating,Primary Care,Fair,52,3,3,3,4,3,3,2,2,23,25.9,High Anxiety,High Anxiety,3,3,3,3,2,
+SUBJ_109,Female,24,Night/Rotating,Outpatient Clinic,Fair,133,3,4,4,4,4,3,2,4,28,30.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_110,Male,58,Night/Rotating,Primary Care,Good,154,2,3,2,2,4,2,2,2,19,21.5,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_111,Female,68,Night/Rotating,Primary Care,Fair,162,5,4,5,4,4,4,3,3,32,35.3,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_112,Female,44,Night/Rotating,Telehealth,Fair,45,5,3,3,4,3,3,3,3,27,26.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_113,Female,62,Day Shift,Primary Care,Fair,283,1,0,0,1,1,1,2,1,7,6.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_114,Female,48,Night/Rotating,Outpatient Clinic,Fair,108,1,2,1,3,3,2,3,3,18,23.2,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_115,Female,48,Night/Rotating,Outpatient Clinic,Good,121,2,2,0,1,2,0,3,1,11,15.5,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_116,Female,38,Day Shift,Outpatient Clinic,Fair,73,2,3,3,1,2,1,0,2,14,15.7,Low Anxiety,Low Anxiety,2,2,1,2,2,2
+SUBJ_117,Male,69,Night/Rotating,Primary Care,Good,337,4,2,1,2,2,3,0,1,15,19.1,Low Anxiety,High Anxiety,2,2,2,2,1,1
+SUBJ_118,Female,39,Day Shift,Primary Care,Poor,186,0,0,2,2,2,1,1,1,9,11.9,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_119,Male,52,Day Shift,Outpatient Clinic,Good,285,1,0,1,1,1,0,1,1,6,8.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_120,Female,53,Day Shift,Outpatient Clinic,Poor,63,3,2,3,2,5,3,5,2,25,23.1,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_121,Male,49,Night/Rotating,Outpatient Clinic,Fair,89,5,3,5,5,4,3,2,5,32,36.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_122,Male,32,Day Shift,Outpatient Clinic,Good,156,3,2,2,3,3,2,2,2,19,18.7,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_123,Male,31,Night/Rotating,Primary Care,Good,250,1,1,1,2,2,1,2,0,10,8.6,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_124,Male,36,Day Shift,Primary Care,Fair,70,0,2,3,2,1,0,1,2,11,10.7,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_125,Female,47,Night/Rotating,Primary Care,Poor,21,3,4,4,4,4,4,4,4,31,33.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_126,Male,21,Day Shift,Telehealth,Fair,43,1,1,2,2,1,1,0,1,9,5.8,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_127,Male,50,Night/Rotating,Primary Care,Poor,210,5,3,5,5,5,4,4,4,35,36.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_128,Female,56,Night/Rotating,Telehealth,Good,148,1,1,0,0,1,1,1,1,6,0,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_129,Female,23,Day Shift,Primary Care,Poor,64,5,3,3,4,4,3,4,2,28,31.4,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_130,Male,33,Day Shift,Primary Care,Poor,89,2,2,2,1,4,3,3,2,19,15.8,High Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_131,Female,74,Day Shift,Outpatient Clinic,Fair,56,2,2,1,2,2,2,2,2,15,16.6,Low Anxiety,Low Anxiety,2,2,2,2,1,2
+SUBJ_132,Male,67,Night/Rotating,Telehealth,Fair,115,3,3,4,4,3,4,4,1,26,33.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_133,Male,67,Day Shift,Telehealth,Poor,154,4,2,3,3,4,3,2,3,24,21.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_134,Male,63,Day Shift,Primary Care,Good,209,2,1,3,2,2,3,2,1,16,12.4,Low Anxiety,Low Anxiety,2,1,2,2,1,2
+SUBJ_135,Male,46,Night/Rotating,Outpatient Clinic,Poor,81,5,5,4,5,5,4,4,4,36,40,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_136,Female,43,Day Shift,Primary Care,Poor,77,1,3,2,3,3,1,1,3,17,15.6,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_137,Male,29,Night/Rotating,Outpatient Clinic,Good,12,2,3,3,2,4,2,4,3,23,27.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_138,Female,59,Night/Rotating,Primary Care,Poor,32,3,4,5,4,1,3,2,2,24,28.7,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_139,Male,28,Night/Rotating,Outpatient Clinic,Good,44,3,3,3,1,1,2,2,1,16,19,Low Anxiety,High Anxiety,2,2,2,2,2,1
+SUBJ_140,Female,31,Day Shift,Outpatient Clinic,Good,87,2,0,0,1,2,0,2,1,8,5.2,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_141,Female,29,Day Shift,Telehealth,Fair,106,1,1,2,2,1,2,1,3,13,13,Low Anxiety,Low Anxiety,1,2,2,1,2,2
+SUBJ_142,Female,60,Day Shift,Outpatient Clinic,Good,222,2,2,1,2,3,2,2,2,16,17.3,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_143,Male,68,Day Shift,Outpatient Clinic,Fair,159,2,1,4,3,2,3,4,3,22,22.1,High Anxiety,High Anxiety,3,3,3,2,,2
+SUBJ_144,Female,43,Day Shift,Primary Care,Poor,165,5,3,4,3,3,5,3,3,29,27.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_145,Female,46,Night/Rotating,Outpatient Clinic,Good,16,4,1,2,1,3,1,2,3,17,20.2,Low Anxiety,High Anxiety,2,2,2,2,,2
+SUBJ_146,Female,58,Day Shift,Telehealth,Fair,274,2,2,1,2,3,4,2,3,19,11.1,High Anxiety,Low Anxiety,2,1,2,2,2,3
+SUBJ_147,Female,65,Day Shift,Primary Care,Poor,173,3,2,2,0,1,2,1,2,13,12.9,Low Anxiety,Low Anxiety,1,1,1,1,2,2
+SUBJ_148,Female,19,Day Shift,Primary Care,Good,48,0,0,2,2,0,2,2,0,8,7.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_149,Female,64,Night/Rotating,Telehealth,Fair,63,2,1,2,4,3,4,3,2,21,24.9,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_150,Male,68,Day Shift,Primary Care,Poor,138,5,5,5,3,5,4,5,4,36,39.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_151,Male,47,Day Shift,Outpatient Clinic,Good,420,2,2,2,0,1,2,0,0,9,8,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_152,Male,44,Night/Rotating,Primary Care,Fair,139,4,2,3,4,3,3,3,2,24,22.8,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_153,Male,47,Day Shift,Primary Care,Fair,385,4,2,4,2,3,3,3,3,24,21.4,High Anxiety,High Anxiety,3,2,3,2,3,3
+SUBJ_154,Female,60,Day Shift,Telehealth,Fair,34,2,3,1,2,1,1,2,3,15,18.3,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_155,Female,23,Night/Rotating,Outpatient Clinic,Fair,135,3,2,2,4,2,1,2,3,19,21,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_156,Female,41,Night/Rotating,Primary Care,Fair,68,3,3,4,4,5,4,2,3,28,31.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_157,Female,44,Day Shift,Primary Care,Good,172,2,2,1,1,2,3,1,2,14,18.3,Low Anxiety,High Anxiety,2,2,1,1,1,1
+SUBJ_158,Female,67,Night/Rotating,Primary Care,Fair,229,4,3,5,3,4,3,2,2,26,30.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_159,Male,40,Night/Rotating,Outpatient Clinic,Good,192,4,2,0,3,4,0,2,1,16,20,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_160,Female,22,Day Shift,Primary Care,Fair,34,2,3,4,2,1,3,2,2,19,21.3,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_161,Female,44,Day Shift,Telehealth,Good,221,3,3,1,2,3,4,1,2,19,25.8,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_162,Male,58,Day Shift,Primary Care,Poor,5,3,2,1,1,3,1,2,1,14,14.4,Low Anxiety,Low Anxiety,2,2,1,1,1,2
+SUBJ_163,Male,65,Day Shift,Primary Care,Fair,136,3,3,5,3,5,2,4,5,30,25.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_164,Male,37,Day Shift,Outpatient Clinic,Fair,231,2,0,2,1,2,1,1,3,12,11.5,Low Anxiety,Low Anxiety,1,1,2,2,,1
+SUBJ_165,Female,49,Night/Rotating,Primary Care,Fair,29,4,5,3,3,4,4,5,3,31,37.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_166,Female,40,Night/Rotating,Telehealth,Good,236,3,2,1,1,2,2,2,3,16,19.8,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_167,Female,22,Day Shift,Telehealth,Fair,189,4,1,5,2,2,2,3,2,21,27.2,High Anxiety,High Anxiety,2,3,2,3,2,3
+SUBJ_168,Female,29,Day Shift,Outpatient Clinic,Good,67,3,3,5,3,2,3,2,3,24,25.1,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_169,Male,44,Day Shift,Outpatient Clinic,Good,115,0,0,1,0,1,1,1,2,6,7.5,Low Anxiety,Low Anxiety,1,1,1,1,,1
+SUBJ_170,Female,30,Night/Rotating,Outpatient Clinic,Fair,80,3,2,3,2,1,1,3,2,17,17.7,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_171,Male,44,Night/Rotating,Primary Care,Fair,306,2,3,2,3,2,2,3,1,18,18.7,High Anxiety,High Anxiety,2,2,2,2,,2
+SUBJ_172,Male,37,Day Shift,Telehealth,Fair,330,2,3,2,2,2,2,2,2,17,15.5,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_173,Male,19,Day Shift,Telehealth,Fair,47,2,1,2,2,2,3,2,1,15,19.1,Low Anxiety,High Anxiety,2,2,2,2,2,3
+SUBJ_174,Female,22,Day Shift,Primary Care,Good,271,1,1,2,2,2,1,2,1,12,10.7,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_175,Male,33,Day Shift,Primary Care,Poor,195,4,4,3,2,3,2,3,2,23,25.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_176,Female,25,Day Shift,Primary Care,Poor,19,3,3,3,3,4,3,3,2,24,23,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_177,Female,34,Night/Rotating,Telehealth,Poor,106,4,3,4,4,4,3,4,5,31,26.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_178,Male,73,Day Shift,Telehealth,Good,261,1,2,2,1,0,2,2,2,12,11.5,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_179,Male,63,Day Shift,Telehealth,Good,163,2,1,2,3,1,1,2,2,14,11.2,Low Anxiety,Low Anxiety,2,1,2,1,1,
+SUBJ_180,Male,21,Day Shift,Outpatient Clinic,Good,58,2,2,2,1,3,2,2,3,17,19,Low Anxiety,High Anxiety,2,2,2,2,,
+SUBJ_181,Female,20,Day Shift,Telehealth,Good,234,1,1,0,1,1,1,1,2,8,3.9,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_182,Male,69,Night/Rotating,Telehealth,Fair,46,3,4,3,2,2,1,2,3,20,18.7,High Anxiety,High Anxiety,2,2,2,2,2,3
+SUBJ_183,Female,65,Day Shift,Telehealth,Good,204,0,1,0,2,2,2,1,2,10,4.3,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_184,Female,51,Night/Rotating,Outpatient Clinic,Good,73,2,2,3,1,2,1,2,3,16,22.6,Low Anxiety,High Anxiety,2,3,2,1,2,2
+SUBJ_185,Female,64,Day Shift,Outpatient Clinic,Poor,50,4,4,5,4,4,4,4,3,32,31.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_186,Male,57,Day Shift,Telehealth,Fair,206,0,0,0,2,0,0,0,2,4,11.5,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_187,Male,27,Night/Rotating,Primary Care,Good,221,3,3,3,2,4,4,3,3,25,29.5,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_188,Female,44,Day Shift,Outpatient Clinic,Fair,151,2,2,2,1,3,2,2,2,16,18.4,Low Anxiety,High Anxiety,2,2,2,2,2,1
+SUBJ_189,Male,56,Night/Rotating,Telehealth,Fair,107,3,4,2,3,4,3,2,2,23,22,High Anxiety,High Anxiety,3,3,3,3,2,
+SUBJ_190,Male,29,Night/Rotating,Primary Care,Poor,84,3,4,3,4,4,4,3,3,28,31.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_191,Male,62,Night/Rotating,Telehealth,Fair,224,2,4,4,3,4,4,3,2,26,31.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_192,Male,29,Day Shift,Outpatient Clinic,Good,66,3,0,3,3,2,4,3,3,21,23.7,High Anxiety,High Anxiety,2,3,3,2,2,2
+SUBJ_193,Female,60,Day Shift,Outpatient Clinic,Poor,117,3,3,5,4,5,3,3,3,29,28.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_194,Male,43,Day Shift,Primary Care,Good,40,1,3,1,1,2,2,2,2,14,14.5,Low Anxiety,Low Anxiety,2,2,1,2,2,2
+SUBJ_195,Female,63,Day Shift,Primary Care,Good,27,1,2,1,2,0,2,1,1,10,8.3,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_196,Female,31,Night/Rotating,Primary Care,Fair,34,3,4,3,5,3,4,4,4,30,33.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_197,Female,51,Day Shift,Primary Care,Fair,122,2,3,1,0,3,2,2,2,15,18.8,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_198,Female,27,Day Shift,Primary Care,Good,101,3,0,2,1,2,2,2,3,15,17.3,Low Anxiety,Low Anxiety,2,2,1,2,2,
+SUBJ_199,Male,50,Night/Rotating,Primary Care,Poor,265,4,4,4,2,5,2,3,3,27,30.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_200,Male,21,Day Shift,Telehealth,Poor,227,3,4,3,2,3,3,2,2,22,26.2,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_201,Male,72,Day Shift,Primary Care,Fair,402,2,2,1,3,2,1,1,1,13,13.9,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_202,Female,61,Day Shift,Telehealth,Good,128,2,2,2,4,1,2,3,3,19,16.3,High Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_203,Female,48,Day Shift,Outpatient Clinic,Good,90,5,3,4,3,3,2,4,5,29,29.8,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_204,Female,69,Day Shift,Telehealth,Fair,138,2,3,2,4,3,3,2,3,22,26.4,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_205,Female,23,Day Shift,Primary Care,Good,307,1,3,2,3,3,2,3,1,18,15.5,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_206,Male,64,Day Shift,Outpatient Clinic,Good,45,3,1,2,2,3,1,1,1,14,14.6,Low Anxiety,Low Anxiety,2,2,2,1,2,2
+SUBJ_207,Female,38,Day Shift,Outpatient Clinic,Poor,264,2,0,2,0,2,0,1,2,9,6.5,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_208,Female,36,Night/Rotating,Telehealth,Poor,188,2,4,2,3,5,2,3,4,25,26.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_209,Female,74,Night/Rotating,Outpatient Clinic,Good,22,3,2,1,2,1,3,2,2,16,16.6,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_210,Female,28,Night/Rotating,Outpatient Clinic,Fair,68,1,2,2,3,1,2,1,1,13,14,Low Anxiety,Low Anxiety,1,2,1,1,1,2
+SUBJ_211,Female,27,Night/Rotating,Outpatient Clinic,Fair,170,2,2,2,3,3,1,3,1,17,19.5,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_212,Female,20,Day Shift,Primary Care,Poor,32,2,3,3,4,4,3,1,2,22,23.2,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_213,Male,60,Night/Rotating,Telehealth,Poor,154,2,2,3,3,2,2,1,1,16,20.5,Low Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_214,Female,52,Night/Rotating,Outpatient Clinic,Good,215,1,1,0,0,0,0,0,0,2,4.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_215,Female,68,Day Shift,Outpatient Clinic,Good,237,1,1,1,2,2,1,1,1,10,6.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_216,Female,55,Night/Rotating,Telehealth,Fair,198,4,4,3,4,4,3,4,4,30,33.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_217,Male,55,Day Shift,Outpatient Clinic,Poor,94,4,4,3,5,3,2,4,3,28,27.3,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_218,Male,30,Day Shift,Primary Care,Fair,76,2,4,3,3,3,4,3,4,26,25.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_219,Male,74,Day Shift,Primary Care,Good,169,3,1,3,3,2,3,3,3,21,23.6,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_220,Male,40,Day Shift,Telehealth,Poor,133,2,3,4,3,3,3,3,1,22,22.1,High Anxiety,High Anxiety,3,3,2,3,,3
+SUBJ_221,Female,69,Day Shift,Telehealth,Poor,74,3,3,3,2,2,4,4,4,25,30.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_222,Male,64,Night/Rotating,Outpatient Clinic,Good,274,1,3,2,0,2,0,2,1,11,14.8,Low Anxiety,Low Anxiety,1,2,1,1,1,
+SUBJ_223,Female,47,Night/Rotating,Telehealth,Good,21,3,2,3,3,2,3,3,3,22,24.8,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_224,Female,53,Day Shift,Telehealth,Fair,195,3,4,3,2,3,4,2,4,25,26.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_225,Female,21,Day Shift,Primary Care,Fair,108,3,2,3,2,1,2,2,2,17,20.2,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_226,Female,68,Night/Rotating,Telehealth,Good,154,2,1,2,2,3,1,2,2,15,24.3,Low Anxiety,High Anxiety,2,3,2,2,2,
+SUBJ_227,Male,29,Day Shift,Primary Care,Good,295,2,1,3,2,2,2,1,1,14,14.4,Low Anxiety,Low Anxiety,2,2,1,2,1,2
+SUBJ_228,Female,51,Day Shift,Primary Care,Good,327,3,1,2,3,2,2,1,1,15,15.3,Low Anxiety,Low Anxiety,2,2,2,2,2,1
+SUBJ_229,Male,26,Day Shift,Primary Care,Good,33,2,1,3,3,2,2,3,1,17,15.7,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_230,Male,71,Day Shift,Primary Care,Poor,30,3,4,2,3,2,1,3,4,22,22.7,High Anxiety,High Anxiety,3,3,2,3,2,3
+SUBJ_231,Female,54,Day Shift,Primary Care,Poor,80,5,4,4,4,5,4,2,3,31,30.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_232,Female,30,Day Shift,Primary Care,Good,121,1,1,2,1,2,1,2,2,12,17.2,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_233,Female,66,Day Shift,Outpatient Clinic,Fair,105,3,0,2,2,1,3,1,1,13,13.8,Low Anxiety,Low Anxiety,1,1,2,1,2,1
+SUBJ_234,Male,31,Day Shift,Primary Care,Fair,52,1,0,0,1,1,0,0,1,4,3.2,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_235,Male,67,Day Shift,Outpatient Clinic,Poor,54,2,1,2,3,2,2,2,3,17,17.4,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_236,Female,68,Day Shift,Telehealth,Fair,58,1,2,3,2,1,2,2,2,15,12.8,Low Anxiety,Low Anxiety,2,2,1,1,2,2
+SUBJ_237,Male,23,Night/Rotating,Telehealth,Good,320,3,2,2,2,3,2,3,1,18,23.7,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_238,Male,40,Day Shift,Telehealth,Good,76,1,2,2,3,1,3,2,1,15,15.7,Low Anxiety,Low Anxiety,2,2,1,2,2,2
+SUBJ_239,Female,29,Day Shift,Outpatient Clinic,Good,184,2,3,5,2,3,2,2,3,22,22.3,High Anxiety,High Anxiety,3,3,3,3,2,2
+SUBJ_240,Male,53,Day Shift,Primary Care,Fair,119,3,3,3,2,5,3,3,4,26,24.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_241,Female,26,Day Shift,Telehealth,Poor,318,2,2,0,4,3,0,2,2,15,18.9,Low Anxiety,High Anxiety,2,2,1,2,,2
+SUBJ_242,Male,46,Day Shift,Telehealth,Fair,242,0,1,0,1,2,1,2,1,8,9.2,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_243,Male,74,Day Shift,Primary Care,Good,158,3,2,2,2,2,2,2,3,18,16.9,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_244,Male,38,Day Shift,Telehealth,Poor,173,3,3,4,3,4,2,3,2,24,23.2,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_245,Female,36,Day Shift,Outpatient Clinic,Fair,41,2,2,2,0,1,1,2,1,11,12.1,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_246,Female,19,Day Shift,Primary Care,Fair,67,4,4,3,4,4,3,2,3,27,27.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_247,Female,37,Day Shift,Telehealth,Poor,306,3,2,3,2,4,3,2,3,22,23.6,High Anxiety,High Anxiety,3,3,2,3,3,3
+SUBJ_248,Male,63,Night/Rotating,Primary Care,Fair,61,2,2,2,2,3,1,2,2,16,16.4,Low Anxiety,Low Anxiety,2,2,2,2,2,1
+SUBJ_249,Male,65,Day Shift,Primary Care,Poor,133,3,2,4,3,3,3,3,5,26,24.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_250,Male,30,Day Shift,Outpatient Clinic,Fair,328,3,2,4,3,4,4,3,2,25,25.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_251,Female,36,Night/Rotating,Telehealth,Good,232,3,0,1,2,2,1,2,1,12,16.5,Low Anxiety,Low Anxiety,1,2,1,1,1,2
+SUBJ_252,Female,24,Day Shift,Primary Care,Fair,208,1,2,2,2,1,3,1,1,13,13.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_253,Female,32,Day Shift,Primary Care,Good,299,2,0,0,2,0,0,1,0,5,10,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_254,Male,71,Night/Rotating,Primary Care,Fair,81,3,4,3,3,4,2,4,4,27,29.7,High Anxiety,High Anxiety,3,3,3,3,,3
+SUBJ_255,Male,33,Day Shift,Telehealth,Fair,219,2,0,1,2,1,1,1,1,9,6.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_256,Female,65,Day Shift,Outpatient Clinic,Good,20,3,2,4,5,5,5,5,2,31,29.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_257,Female,61,Day Shift,Telehealth,Good,210,2,0,1,2,2,2,2,2,13,17.7,Low Anxiety,Low Anxiety,1,2,1,1,2,2
+SUBJ_258,Male,50,Day Shift,Primary Care,Fair,320,4,2,4,0,3,1,3,2,19,20.2,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_259,Male,27,Day Shift,Primary Care,Poor,206,2,2,1,3,3,3,2,2,18,18,High Anxiety,High Anxiety,2,2,2,2,2,3
+SUBJ_260,Female,73,Day Shift,Telehealth,Fair,193,1,0,1,1,4,1,1,2,11,9.3,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_261,Male,54,Day Shift,Outpatient Clinic,Fair,130,3,3,1,2,3,1,3,2,18,19.4,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_262,Male,53,Day Shift,Outpatient Clinic,Fair,103,1,0,0,1,1,1,2,1,7,8.1,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_263,Male,59,Day Shift,Primary Care,Fair,65,3,4,4,5,4,4,3,3,30,32.4,High Anxiety,High Anxiety,3,3,3,3,3,
+SUBJ_264,Female,19,Day Shift,Outpatient Clinic,Fair,104,4,5,2,3,1,3,2,2,22,20.8,High Anxiety,High Anxiety,3,2,3,3,3,3
+SUBJ_265,Male,42,Day Shift,Outpatient Clinic,Fair,89,2,3,2,3,2,2,2,4,20,23.1,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_266,Female,48,Day Shift,Telehealth,Good,103,1,2,2,3,3,1,3,2,17,19.1,Low Anxiety,High Anxiety,2,2,1,2,2,2
+SUBJ_267,Male,37,Day Shift,Primary Care,Fair,107,4,3,5,4,3,2,4,3,28,24.1,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_268,Female,44,Day Shift,Outpatient Clinic,Good,160,1,1,1,2,3,0,0,2,10,10.1,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_269,Male,71,Night/Rotating,Outpatient Clinic,Poor,53,4,4,4,4,3,3,3,2,27,31.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_270,Male,41,Day Shift,Primary Care,Poor,88,4,2,3,2,3,3,4,3,24,23.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_271,Female,25,Day Shift,Primary Care,Poor,133,3,1,3,3,3,2,3,3,21,19.7,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_272,Male,49,Night/Rotating,Telehealth,Good,97,2,0,2,3,1,3,3,5,19,27,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_273,Male,47,Night/Rotating,Primary Care,Poor,120,2,3,2,3,3,2,4,2,21,23.7,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_274,Male,68,Night/Rotating,Primary Care,Fair,125,3,3,2,3,3,4,4,3,25,27,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_275,Female,49,Night/Rotating,Outpatient Clinic,Fair,212,4,3,4,5,2,2,4,2,26,29,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_276,Female,30,Day Shift,Primary Care,Fair,5,0,0,0,1,0,1,0,0,2,2.4,Low Anxiety,Low Anxiety,1,1,1,1,1,
+SUBJ_277,Female,37,Day Shift,Telehealth,Good,343,3,3,1,1,1,1,1,2,13,10.8,Low Anxiety,Low Anxiety,1,1,1,2,2,
+SUBJ_278,Female,63,Day Shift,Primary Care,Good,114,1,1,0,1,1,1,2,2,9,6.2,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_279,Male,44,Day Shift,Primary Care,Good,107,2,1,1,2,2,0,2,2,12,9.9,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_280,Male,62,Day Shift,Outpatient Clinic,Fair,15,2,4,3,4,3,3,3,4,26,25.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_281,Female,41,Day Shift,Telehealth,Good,33,2,1,2,2,1,1,2,1,12,15.6,Low Anxiety,Low Anxiety,1,2,1,1,1,2
+SUBJ_282,Female,59,Day Shift,Outpatient Clinic,Fair,102,4,2,3,3,1,2,2,3,20,16.7,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_283,Male,29,Night/Rotating,Telehealth,Good,349,2,1,1,1,2,1,1,2,11,13.8,Low Anxiety,Low Anxiety,1,2,1,1,1,2
+SUBJ_284,Female,54,Day Shift,Primary Care,Poor,135,3,3,1,3,3,2,2,2,19,24.5,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_285,Male,19,Night/Rotating,Primary Care,Fair,336,2,1,2,3,4,2,3,2,19,20.7,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_286,Female,44,Night/Rotating,Telehealth,Good,97,2,1,1,1,1,0,2,1,9,2.1,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_287,Male,39,Day Shift,Outpatient Clinic,Good,108,3,1,2,3,1,3,3,3,19,16.7,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_288,Female,60,Day Shift,Telehealth,Good,139,2,4,3,1,2,3,2,5,22,17.5,High Anxiety,Low Anxiety,3,2,2,2,2,3
+SUBJ_289,Male,50,Day Shift,Outpatient Clinic,Fair,18,2,2,2,3,3,2,3,2,19,16.3,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_290,Male,47,Night/Rotating,Primary Care,Fair,107,2,2,1,1,3,1,2,3,15,19,Low Anxiety,High Anxiety,2,2,2,1,2,
+SUBJ_291,Male,51,Night/Rotating,Primary Care,Good,205,2,2,3,5,2,4,2,3,23,22.5,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_292,Female,70,Day Shift,Outpatient Clinic,Fair,97,5,2,2,2,2,2,1,3,19,17.4,High Anxiety,Low Anxiety,2,2,2,2,,2
+SUBJ_293,Male,32,Night/Rotating,Outpatient Clinic,Good,88,3,2,2,2,4,2,3,4,22,28,High Anxiety,High Anxiety,3,3,3,2,2,2
+SUBJ_294,Female,51,Day Shift,Outpatient Clinic,Poor,20,3,4,4,2,4,2,2,3,24,28.8,High Anxiety,High Anxiety,3,3,3,2,3,
+SUBJ_295,Male,70,Day Shift,Primary Care,Good,222,2,2,2,3,3,0,2,3,17,19.8,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_296,Male,44,Day Shift,Telehealth,Good,11,3,1,2,3,4,4,2,4,23,25,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_297,Male,73,Day Shift,Outpatient Clinic,Poor,25,4,4,4,4,3,4,3,5,31,27.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_298,Male,31,Night/Rotating,Primary Care,Fair,73,3,3,3,2,2,3,2,2,20,24.9,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_299,Male,36,Day Shift,Primary Care,Poor,43,4,4,5,3,5,4,5,4,34,32.5,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_300,Female,19,Day Shift,Telehealth,Poor,271,2,3,3,4,2,4,3,4,25,25,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_301,Female,23,Day Shift,Telehealth,Good,109,4,3,2,3,1,3,3,2,21,16.2,High Anxiety,Low Anxiety,2,2,3,2,3,3
+SUBJ_302,Male,23,Night/Rotating,Telehealth,Good,72,4,4,4,4,3,3,4,3,29,28.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_303,Male,25,Day Shift,Telehealth,Good,112,2,2,2,2,2,2,2,2,16,19.4,Low Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_304,Female,40,Day Shift,Telehealth,Fair,265,3,3,3,4,2,3,3,2,23,24.3,High Anxiety,High Anxiety,3,3,3,2,3,3
+SUBJ_305,Male,58,Day Shift,Telehealth,Good,154,0,1,1,1,2,1,1,1,8,9.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_306,Female,53,Day Shift,Primary Care,Fair,85,4,3,4,2,4,3,5,3,28,27.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_307,Female,67,Day Shift,Outpatient Clinic,Good,39,4,3,4,2,3,3,3,3,25,25.5,High Anxiety,High Anxiety,3,3,3,3,3,
+SUBJ_308,Female,43,Night/Rotating,Primary Care,Good,24,3,5,4,4,4,4,4,4,32,35.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_309,Female,68,Day Shift,Outpatient Clinic,Good,58,0,1,1,2,3,2,2,1,12,11.2,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_310,Male,71,Day Shift,Outpatient Clinic,Poor,72,3,2,3,3,3,3,3,2,22,22.1,High Anxiety,High Anxiety,3,3,3,2,3,3
+SUBJ_311,Male,48,Day Shift,Primary Care,Poor,122,5,4,5,5,5,4,4,4,36,37.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_312,Female,18,Day Shift,Outpatient Clinic,Good,204,3,2,2,2,4,2,2,2,19,21.2,High Anxiety,High Anxiety,2,2,2,2,2,2
+SUBJ_313,Male,30,Day Shift,Primary Care,Poor,48,2,1,2,3,2,2,3,2,17,18.6,Low Anxiety,High Anxiety,2,2,1,2,2,2
+SUBJ_314,Female,43,Night/Rotating,Telehealth,Good,21,3,1,3,4,4,4,3,4,26,29.5,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_315,Female,24,Day Shift,Outpatient Clinic,Good,420,2,2,1,2,0,1,2,3,13,10.3,Low Anxiety,Low Anxiety,1,1,1,1,2,1
+SUBJ_316,Male,39,Day Shift,Telehealth,Good,126,4,2,3,4,2,1,4,1,21,20.8,High Anxiety,High Anxiety,2,3,2,2,2,3
+SUBJ_317,Male,63,Day Shift,Outpatient Clinic,Fair,138,1,2,2,2,2,1,1,2,13,12.8,Low Anxiety,Low Anxiety,1,1,2,2,1,1
+SUBJ_318,Male,50,Night/Rotating,Primary Care,Fair,87,5,4,5,4,3,5,5,5,36,37.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_319,Female,36,Night/Rotating,Primary Care,Poor,361,3,2,2,2,3,3,4,2,21,24.1,High Anxiety,High Anxiety,2,3,2,2,2,
+SUBJ_320,Female,63,Day Shift,Outpatient Clinic,Poor,226,3,2,2,1,1,1,0,3,13,13.2,Low Anxiety,Low Anxiety,1,1,1,1,2,2
+SUBJ_321,Female,33,Day Shift,Telehealth,Poor,23,4,4,3,5,3,3,2,3,27,34.7,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_322,Female,71,Night/Rotating,Outpatient Clinic,Good,57,3,3,0,3,3,0,1,3,16,19.3,Low Anxiety,High Anxiety,2,2,2,1,2,2
+SUBJ_323,Female,44,Night/Rotating,Telehealth,Fair,75,4,3,5,5,5,3,4,4,33,33.5,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_324,Female,25,Day Shift,Telehealth,Fair,134,2,1,2,3,2,2,2,3,17,15.1,Low Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_325,Female,59,Night/Rotating,Outpatient Clinic,Good,132,3,3,2,2,2,2,2,3,19,23.4,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_326,Male,55,Day Shift,Outpatient Clinic,Poor,100,2,5,4,4,5,4,3,3,30,36,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_327,Female,29,Day Shift,Telehealth,Fair,53,2,1,1,4,3,0,2,1,14,13.3,Low Anxiety,Low Anxiety,2,2,2,2,2,
+SUBJ_328,Female,26,Day Shift,Primary Care,Fair,211,2,1,2,1,2,1,2,1,12,14,Low Anxiety,Low Anxiety,1,2,1,1,1,1
+SUBJ_329,Male,42,Day Shift,Primary Care,Good,322,0,2,1,1,1,0,1,3,9,7.4,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_330,Female,59,Night/Rotating,Telehealth,Poor,133,4,3,3,3,4,3,2,2,24,21.6,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_331,Male,47,Day Shift,Primary Care,Fair,274,0,1,0,0,1,1,0,0,3,3.3,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_332,Female,32,Day Shift,Telehealth,Fair,188,2,3,2,1,2,1,3,2,16,22.7,Low Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_333,Male,59,Night/Rotating,Primary Care,Good,86,3,3,4,2,4,4,4,2,26,31.3,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_334,Male,19,Night/Rotating,Outpatient Clinic,Good,40,3,1,2,0,3,3,3,3,18,21.6,High Anxiety,High Anxiety,2,3,2,2,2,2
+SUBJ_335,Female,57,Day Shift,Telehealth,Fair,109,1,2,1,1,3,1,2,2,13,10.5,Low Anxiety,Low Anxiety,1,1,2,1,1,2
+SUBJ_336,Female,70,Night/Rotating,Outpatient Clinic,Poor,88,1,3,4,2,3,3,3,2,21,25.3,High Anxiety,High Anxiety,2,3,3,2,3,3
+SUBJ_337,Female,57,Day Shift,Primary Care,Good,69,3,2,1,3,0,1,3,2,15,15.6,Low Anxiety,Low Anxiety,2,2,1,2,1,2
+SUBJ_338,Female,48,Day Shift,Primary Care,Poor,45,5,3,4,3,3,2,5,5,30,28.8,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_339,Male,28,Day Shift,Telehealth,Fair,420,1,0,2,1,2,1,1,3,11,9.3,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_340,Male,47,Night/Rotating,Telehealth,Poor,119,4,3,2,3,3,3,3,4,25,32,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_341,Male,66,Day Shift,Telehealth,Fair,124,2,1,2,2,3,1,4,2,17,16.1,Low Anxiety,Low Anxiety,2,2,2,2,2,3
+SUBJ_342,Female,50,Day Shift,Primary Care,Good,145,1,2,2,1,1,3,2,3,15,15,Low Anxiety,Low Anxiety,2,2,2,2,1,1
+SUBJ_343,Male,45,Day Shift,Telehealth,Good,65,1,1,3,1,2,0,0,1,9,5.4,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_344,Male,66,Day Shift,Primary Care,Good,92,2,1,2,2,2,1,2,1,13,13.1,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_345,Male,72,Night/Rotating,Outpatient Clinic,Fair,65,0,3,2,3,3,1,1,2,15,18,Low Anxiety,High Anxiety,2,2,2,1,2,2
+SUBJ_346,Male,41,Day Shift,Outpatient Clinic,Fair,62,1,1,2,1,1,0,1,2,9,9.3,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_347,Male,37,Night/Rotating,Outpatient Clinic,Good,159,3,3,3,3,3,1,3,3,22,25.8,High Anxiety,High Anxiety,3,3,2,2,2,3
+SUBJ_348,Male,58,Night/Rotating,Primary Care,Fair,177,4,3,4,5,4,2,4,4,30,36.2,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_349,Male,37,Day Shift,Outpatient Clinic,Good,65,3,4,3,2,3,4,2,4,25,26.4,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_350,Female,61,Day Shift,Primary Care,Poor,156,2,3,2,3,2,2,2,3,19,20,High Anxiety,High Anxiety,2,2,2,2,,3
+SUBJ_351,Female,48,Day Shift,Telehealth,Poor,77,3,2,3,1,4,2,1,2,18,17.3,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_352,Female,29,Day Shift,Outpatient Clinic,Good,102,3,2,2,2,1,2,2,1,15,16.5,Low Anxiety,Low Anxiety,2,2,2,2,2,1
+SUBJ_353,Male,34,Day Shift,Primary Care,Good,28,4,4,3,3,2,3,3,2,24,26.6,High Anxiety,High Anxiety,3,3,3,3,2,3
+SUBJ_354,Female,35,Night/Rotating,Primary Care,Fair,278,0,0,1,0,1,2,1,0,5,8.3,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_355,Male,28,Day Shift,Outpatient Clinic,Fair,164,4,2,3,2,5,2,4,3,25,25.9,High Anxiety,High Anxiety,3,3,3,3,3,3
+SUBJ_356,Male,42,Day Shift,Primary Care,Fair,178,1,0,2,0,1,1,2,2,9,11,Low Anxiety,Low Anxiety,1,1,1,1,1,
+SUBJ_357,Female,58,Day Shift,Telehealth,Fair,207,2,1,1,1,1,0,4,1,11,6.8,Low Anxiety,Low Anxiety,1,1,1,1,1,2
+SUBJ_358,Female,75,Day Shift,Primary Care,Good,124,2,3,3,2,1,3,2,2,18,16.6,High Anxiety,Low Anxiety,2,2,2,2,2,2
+SUBJ_359,Male,73,Day Shift,Primary Care,Good,55,1,0,1,2,2,0,1,1,8,7.6,Low Anxiety,Low Anxiety,1,1,1,1,1,1
+SUBJ_360,Male,57,Day Shift,Primary Care,Poor,107,3,2,3,3,1,3,2,3,20,22.8,High Anxiety,High Anxiety,2,3,3,2,2,3
