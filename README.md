@@ -41,6 +41,15 @@ shiny::runGitHub("CatAgreeApp", "peterdhart")
 
 ---
 
+## Shared Practice Dataset (`perceived_anxiety_practice_data.csv`)
+
+A simulated cross-app dataset ($N = 360$, 25 variables) is included in this repository so researchers and students can test both **`LoAapp`** and **`CatAgreeApp`** using a single unified file:
+
+* **Demographic & Contextual Moderators:** `Sex` (`Female`, `Male`), `Age` (18–75 years), `Shift_Schedule` (`Day Shift`, `Night/Rotating`), `Clinical_Setting` (`Primary Care`, `Outpatient Clinic`, `Telehealth`), `Sleep_Quality` (`Good`, `Fair`, `Poor`), and `Exercise_Min_Wk` (0–420 min/week).
+* **Scale Items & Continuous Measures (`LoAapp`):** Map `Anxiety_EMA_Cont` vs. `Anxiety_Ref_Cont` (0–40 scale) to uncover systematic upward bias in `Night/Rotating` shift workers and widened Limits of Agreement in `Telehealth` evaluations, and optionally select `Anx_Item1`–`Anx_Item8` (0–5 Likert items summing to `Anxiety_Ref_Cont`) to evaluate subgroup Cronbach's $\alpha$ and unidimensionality.
+* **Pairwise Categorical Classifications (`CatAgreeApp`, 2-Rater Mode):** Map either `Anxiety_EMA_Binary` vs. `Anxiety_Ref_Binary` (`High Anxiety` vs. `Low Anxiety`, $2 \times 2$) or `Anxiety_EMA_Stage3` vs. `Anxiety_Ref_Stage3` (`1: Low`, `2: Moderate`, `3: High`, $3 \times 3$).
+* **Multi-Rater Panel Ratings (`CatAgreeApp`, 3+ Rater Mode):** Map `Panel_Rater_1` through `Panel_Rater_4` (includes realistic missing ratings in Raters 3 and 4 alongside upward severity drift by `Panel_Rater_4` in `Telehealth` and `Poor` sleep subgroups).
+
 ## Data Privacy Notice
 
 * **Local Execution:** When launched via `shiny::runGitHub()` or downloaded locally, all calculations execute 100% on your local computer; no data ever leaves your machine.
