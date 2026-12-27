@@ -544,8 +544,8 @@ server <- function(input, output, session) {
         selectInput("r2_col", "Rater 2 / Reference (Columns):", choices = cat_like, selected = def_r2)
       )
     } else {
-      clin_cols <- grep("^Clinician_|^Rater_", cat_like, value = TRUE)
-      def_multi <- if (length(clin_cols) >= 3) clin_cols else cat_like[seq_len(min(4, length(cat_like)))]
+            clin_cols <- grep("clinician|rater|panel|judge|coder", cat_like, ignore.case = TRUE, value = TRUE)
+      def_multi <- if (length(clin_cols) >= 3) clin_cols else tail(cat_like, min(4, length(cat_like)))
       selectInput("multi_cols", "Select 3 or More Rater Columns:",
                   choices = cat_like, selected = def_multi, multiple = TRUE)
     }
