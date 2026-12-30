@@ -38,6 +38,9 @@ install.packages(c("shiny", "plotly"))
 # 2. Launch directly from GitHub on your local desktop
 shiny::runGitHub("CatAgreeApp", "peterdhart")
 ```
+**Alternative Offline Launch (For Firewalled Workstations):**
+1. Click the green **Code** button at the top of this repository and select **Download ZIP** (or download the archived release from Zenodo).
+2. Unzip the folder, open `app.R` in RStudio, and click **Run App** (or run `shiny::runApp("path/to/folder")`).
 
 ---
 
